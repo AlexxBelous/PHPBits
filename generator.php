@@ -31,7 +31,7 @@ function create_for_number(int $n) {
         if (!file_exists($file)) {
             $content = "";
             if ($type === 'questions') {
-                $content = "<!-- Вопрос номер - $n --> \n<div class=\"question-template\">\n    <p></p>\n</div>\n";
+                $content = "<!-- Вопрос номер - $n --> \n<div class=\"question-template\"><p></p></div>\n";
             } elseif ($type === 'database') {
                 $content = "<?php\n// Данные для вопроса №$n \nreturn [\n\n];\n";
             } elseif ($type === 'answers') {
