@@ -69,3 +69,11 @@ if (!function_exists('show_answer')) {
 register_shutdown_function(function () {
     show_answer('answer-dynamicNumber.phps');
 });
+
+
+function custom_dump($data)
+{
+    echo "<pre>";
+    var_dump($data);
+    echo "</pre>";
+}

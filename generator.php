@@ -33,7 +33,7 @@ function create_for_number(int $n) {
             if ($type === 'questions') {
                 $content = "<!-- Вопрос номер - $n --> \n<div class=\"question-template\">\n    <p></p>\n</div>\n";
             } elseif ($type === 'database') {
-                $content = "<?php\n// Данные для вопроса например  №$n \nreturn [\n\n];\n";
+                $content = "<?php\n// Данные для вопроса №$n \nreturn [\n\n];\n";
             } elseif ($type === 'answers') {
                 $content = "<?php\n\n";
             }
